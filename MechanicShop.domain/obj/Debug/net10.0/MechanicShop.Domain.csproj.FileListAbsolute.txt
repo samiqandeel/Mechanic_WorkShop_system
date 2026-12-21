@@ -1,0 +1,14 @@
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.domain\obj\Debug\net10.0\MechanicShop.domain.csproj.AssemblyReference.cache
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.domain\obj\Debug\net10.0\MechanicShop.domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.domain\obj\Debug\net10.0\MechanicShop.domain.AssemblyInfoInputs.cache
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.domain\obj\Debug\net10.0\MechanicShop.domain.AssemblyInfo.cs
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.domain\obj\Debug\net10.0\MechanicShop.domain.csproj.CoreCompileInputs.cache
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.domain\obj\Debug\net10.0\MechanicShop.domain.sourcelink.json
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.domain\bin\Debug\net10.0\MechanicShop.domain.deps.json
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.domain\bin\Debug\net10.0\MechanicShop.domain.dll
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.domain\bin\Debug\net10.0\MechanicShop.domain.pdb
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.domain\obj\Debug\net10.0\MechanicShop.domain.dll
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.domain\obj\Debug\net10.0\refint\MechanicShop.domain.dll
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.domain\obj\Debug\net10.0\MechanicShop.domain.pdb
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.domain\obj\Debug\net10.0\ref\MechanicShop.domain.dll
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.domain\obj\Debug\net10.0\Mechanic.A7682D2A.Up2Date
