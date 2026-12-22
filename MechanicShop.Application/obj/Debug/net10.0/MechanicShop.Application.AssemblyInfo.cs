@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MechanicShop.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5df5309e7d67cb91bf5d09a4d42c700dd969cb57")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0e7111ee94afdb7c59abf2d08cd4d20ff4be0e44")]
 [assembly: System.Reflection.AssemblyProductAttribute("MechanicShop.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MechanicShop.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
