@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MechanicShop.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5df5309e7d67cb91bf5d09a4d42c700dd969cb57")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+360701cc71f8354fdd35def656b459a29c60e55c")]
 [assembly: System.Reflection.AssemblyProductAttribute("MechanicShop.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MechanicShop.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

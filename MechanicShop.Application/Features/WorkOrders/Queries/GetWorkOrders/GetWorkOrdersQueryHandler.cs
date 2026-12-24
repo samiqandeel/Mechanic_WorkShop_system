@@ -141,8 +141,8 @@ public class GetWorkOrdersQueryHandler(IAppDbContext context)
 
         return sortColumn.ToLower() switch
         {
-            "createdat" => isDescending ? query.OrderByDescending(wo => wo.CreaedAtUtc) : query.OrderBy(wo => wo.CreaedAtUtc),
-            "updatedat" => isDescending ? query.OrderByDescending(wo => wo.LastModifiedAtUtc) : query.OrderBy(wo => wo.LastModifiedAtUtc),
+            "createdat" => isDescending ? query.OrderByDescending(wo => wo.CreatedAtUtc) : query.OrderBy(wo => wo.CreatedAtUtc),
+            "updatedat" => isDescending ? query.OrderByDescending(wo => wo.LastModifiedUtc) : query.OrderBy(wo => wo.LastModifiedUtc),
             "startat" => isDescending ? query.OrderByDescending(wo => wo.StartAtUtc) : query.OrderBy(wo => wo.StartAtUtc),
             "endat" => isDescending ? query.OrderByDescending(wo => wo.EndAtUtc) : query.OrderBy(wo => wo.EndAtUtc),
             "state" => isDescending ? query.OrderByDescending(wo => wo.State) : query.OrderBy(wo => wo.State),
@@ -150,7 +150,7 @@ public class GetWorkOrdersQueryHandler(IAppDbContext context)
             "total" => isDescending ? query.OrderByDescending(wo => wo.Total) : query.OrderBy(wo => wo.Total),
             "vehicleid" => isDescending ? query.OrderByDescending(wo => wo.VehicleId) : query.OrderBy(wo => wo.VehicleId),
             "laborid" => isDescending ? query.OrderByDescending(wo => wo.LaborId) : query.OrderBy(wo => wo.LaborId),
-            _ => query.OrderByDescending(wo => wo.CreaedAtUtc) // Default sorting
+            _ => query.OrderByDescending(wo => wo.CreatedAtUtc) // Default sorting
         };
     }
 }

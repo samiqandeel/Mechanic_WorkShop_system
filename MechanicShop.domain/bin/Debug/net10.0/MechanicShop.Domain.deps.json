@@ -6,12 +6,12 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v10.0": {
-      "MechanicShop.Domain/1.0.0": {
+      "MechanicShop.domain/1.0.0": {
         "dependencies": {
           "MediatR": "14.0.0"
         },
         "runtime": {
-          "MechanicShop.Domain.dll": {}
+          "MechanicShop.domain.dll": {}
         }
       },
       "MediatR/14.0.0": {
@@ -100,7 +100,7 @@
     }
   },
   "libraries": {
-    "MechanicShop.Domain/1.0.0": {
+    "MechanicShop.domain/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

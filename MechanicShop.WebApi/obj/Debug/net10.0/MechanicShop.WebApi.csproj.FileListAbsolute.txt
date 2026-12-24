@@ -74,3 +74,4 @@ C:\Users\Sami\Desktop\MechanicShop\MechanicShop.WebApi\bin\Debug\net10.0\Microso
 C:\Users\Sami\Desktop\MechanicShop\MechanicShop.WebApi\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
 C:\Users\Sami\Desktop\MechanicShop\MechanicShop.WebApi\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
 C:\Users\Sami\Desktop\MechanicShop\MechanicShop.WebApi\bin\Debug\net10.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Sami\Desktop\MechanicShop\MechanicShop.WebApi\bin\Debug\net10.0\FluentValidation.DependencyInjectionExtensions.dll

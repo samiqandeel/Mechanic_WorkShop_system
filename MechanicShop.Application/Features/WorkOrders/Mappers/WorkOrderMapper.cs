@@ -31,7 +31,7 @@ public static class WorkOrderMapper
             TotalCost = entity.RepairTasks.Sum(rt => rt.TotalCost),
             TotalDurationInMins = entity.RepairTasks.Sum(rt => (int)rt.EstimatedDurationInMins),
             InvoiceId = entity.Invoice?.Id,
-            CreatedAt = entity.CreaedAtUtc
+            CreatedAt = entity.CreatedAtUtc
         };
     }
 
