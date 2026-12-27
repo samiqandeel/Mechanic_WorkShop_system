@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("5d25ae09-de65-447b-8220-ad7a1dd6d437")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("MechanicShop.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+360701cc71f8354fdd35def656b459a29c60e55c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba02fb15b66d5b53f4648d4a72b17b6404ce870a")]
 [assembly: System.Reflection.AssemblyProductAttribute("MechanicShop.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MechanicShop.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
